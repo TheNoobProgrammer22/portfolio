@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>frame2frame</title>
+  <meta name="description" content="frame2frame — Freelance photographer and videographer. Cinematic storytelling through portraits, events, and film." />
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Fonts — SF Pro via fontshare as fallback -->
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet" />
+
+  <!-- GLightbox -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+
+  <link rel="icon" type="image/png" href="Group 14.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ PRELOADER ============ -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-line"></div>
+      <span class="preloader-text">LOADING</span>
+    </div>
+  </div>
+
+  <!-- ============ CUSTOM CURSOR ============ -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- ============ FILM GRAIN OVERLAY ============ -->
+  <div class="film-grain"></div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo"><img src="Group 14.png" alt="frame2frame" /></a>
+    <ul class="nav-links">
+      <li><a href="#portfolio">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <ul>
+      <li><a href="#portfolio">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section id="hero">
+    <div class="hero-video-wrap">
+      <video autoplay muted loop playsinline id="hero-video" poster="https://images.unsplash.com/photo-1492691527719-9d1e2d1c9a0b?w=1920&q=80">
+        <source src="https://videos.pexels.com/video-files/5765215/5765215-uhd_2560_1440_30fps.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-subtitle" data-animate="fade-up">frame2frame</p>
+      <h1 class="hero-title" data-animate="fade-up" data-delay="0.2">
+        <span class="hero-name">Om</span><br/>
+        <span class="hero-name accent">Satyarthi</span>
+      </h1>
+      <p class="hero-tagline" data-animate="fade-up" data-delay="0.5">Visual Storyteller</p>
+      <a href="#portfolio" class="hero-cta" data-animate="fade-up" data-delay="0.7">View Work</a>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============ PORTFOLIO ============ -->
+  <section id="portfolio">
+    <div class="section-header" data-animate="fade-up">
+      <span class="section-number">01</span>
+      <h2 class="section-title">Selected Work</h2>
+    </div>
+
+    <div class="portfolio-filters" data-animate="fade-up" data-delay="0.2">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="modelling">Modelling</button>
+      <button class="filter-btn" data-filter="fashion">Fashion</button>
+      <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+      <button class="filter-btn" data-filter="pre-wed">Pre-Wed</button>
+      <button class="filter-btn" data-filter="concerts">Concerts</button>
+      <button class="filter-btn" data-filter="portraits">Portraits</button>
+      <button class="filter-btn" data-filter="street">Street</button>
+    </div>
+
+    <div class="portfolio-grid">
+      <!-- Modelling -->
+      <a href="modelling.jpg" class="portfolio-item modelling" data-glightbox="title:Modelling; description:Professional modelling portfolio" data-category="modelling">
+        <div class="portfolio-img-wrap">
+          <img data-src="modelling.jpg" alt="Modelling" class="lazy" />
+        </div>
+        <div class="portfolio-item-info"><span>Modelling</span><em>Portfolio</em></div>
+      </a>
+
+      <!-- Fashion -->
+      <a href="fashion.jpg" class="portfolio-item fashion" data-glightbox="title:Fashion; description:High fashion and editorial work" data-category="fashion">
+        <div class="portfolio-img-wrap">
+          <img data-src="fashion.jpg" alt="Fashion" class="lazy" />
+        </div>
+        <div class="portfolio-item-info"><span>Fashion</span><em>Editorial</em></div>
+      </a>
+
+      <!-- Lifestyle -->
+      <a href="lifestyle.jpg" class="portfolio-item lifestyle" data-glightbox="title:Lifestyle; description:Candid lifestyle and outdoor sessions" data-category="lifestyle">
+        <div class="portfolio-img-wrap">
+          <img data-src="lifestyle.jpg" alt="Lifestyle" class="lazy" />
+        </div>
+        <div class="portfolio-item-info"><span>Lifestyle</span><em>Candid</em></div>
+      </a>
+
+      <!-- Pre-Wed -->
+      <a href="pre-wed.jpg" class="portfolio-item pre-wed" data-glightbox="title:Pre-Wed; description:Romantic pre-wedding shoots" data-category="pre-wed">
+        <div class="portfolio-img-wrap">
+          <img data-src="pre-wed.jpg" alt="Pre-Wed" class="lazy" />
+        </div>
+        <div class="portfolio-item-info"><span>Pre-Wed</span><em>Love</em></div>
+      </a>
+
+      <!-- Concerts -->
+      <a href="concerts.jpg" class="portfolio-item concerts" data-glightbox="title:Concerts; description:Live performance and event coverage" data-category="concerts">
+        <div class="portfolio-img-wrap">
+          <img data-src="concerts.jpg" alt="Concerts" class="lazy" />
+        </div>
+        <div class="portfolio-item-info"><span>Concerts</span><em>Live</em></div>
+      </a>
+
+      <!-- Portraits -->
+      <a href="portrait.jpg" class="portfolio-item portraits" data-glightbox="title:Portraits; description:Natural light portrait sessions" data-category="portraits">
+        <div class="portfolio-img-wrap">
+          <img data-src="portrait.jpg" alt="Portraits" class="lazy" />
+        </div>
+        <div class="portfolio-item-info"><span>Portraits</span><em>Character</em></div>
+      </a>
+
+      <!-- Street -->
+      <a href="street.jpg" class="portfolio-item street" data-glightbox="title:Street; description:Urban street photography" data-category="street">
+        <div class="portfolio-img-wrap">
+          <img data-src="street.jpg" alt="Street" class="lazy" />
+        </div>
+        <div class="portfolio-item-info"><span>Street</span><em>Urban</em></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about">
+    <div class="section-header" data-animate="fade-up">
+      <span class="section-number">02</span>
+      <h2 class="section-title">About</h2>
+    </div>
+    <div class="about-content">
+      <div class="about-image" data-animate="fade-right">
+        <img data-src="https://images.unsplash.com/photo-1554048612-b6a482bc67e5?w=800&q=80" alt="Om Satyarthi" class="lazy" />
+      </div>
+      <div class="about-text" data-animate="fade-left" data-delay="0.3">
+        <p class="about-lead">I don’t just capture moments. I pursue the emotion behind them.</p>
+        <p>At frame2frame, we craft stories through light, movement, and mood. From intimate portraits to expansive cinematic visuals, our work exists in the space between what you see and what you feel.</p>
+        <p>Every frame asks something. Every cut responds.</p>
+        <p>We believe the most powerful visuals don’t just show. They stay with you, quietly, long after the moment has passed.</p>
+        <p>Based in India. Available worldwide.</p>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-number">crafted by vision</span><span class="stat-label">Est. 2024</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section id="services">
+    <div class="section-header" data-animate="fade-up">
+      <span class="section-number">03</span>
+      <h2 class="section-title">Services</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card" data-animate="fade-up" data-delay="0">
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.5"/><path d="M20 16l12 8-12 8V16z" fill="currentColor"/></svg>
+        </div>
+        <h3>Cinematic Video Shoots</h3>
+        <p>From concept to final cut — narrative-driven film production with a distinct visual language. Short films, music videos, brand stories.</p>
+      </div>
+      <div class="service-card" data-animate="fade-up" data-delay="0.15">
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="12" width="32" height="24" rx="3" stroke="currentColor" stroke-width="1.5"/><circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="1.5"/><circle cx="14" cy="17" r="1.5" fill="currentColor"/></svg>
+        </div>
+        <h3>Portrait Photography</h3>
+        <p>Environmental and studio portraits that reveal character. Editorial, personal branding, and fine-art sessions shaped by natural light.</p>
+      </div>
+      <div class="service-card" data-animate="fade-up" data-delay="0.3">
+        <div class="service-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="18" cy="24" r="8" stroke="currentColor" stroke-width="1.5"/><circle cx="30" cy="24" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M24 18.5v11" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <h3>Color Grading &amp; Correction</h3>
+        <p>Post-production that elevates. Professional color grading, correction, and retouching that gives your project a signature cinematic look.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact">
+    <div class="section-header" data-animate="fade-up">
+      <span class="section-number">04</span>
+      <h2 class="section-title">Get in Touch</h2>
+    </div>
+    <div class="contact-content">
+      <div class="contact-info" data-animate="fade-right">
+        <p class="contact-lead">Have a project in mind? Let's create something extraordinary together.</p>
+        <div class="contact-details">
+          <a href="mailto:omsatyarthi76@gmail.com">omsatyarthi76@gmail.com</a>
+          <span>Based in India · Available worldwide</span>
+        </div>
+        <div class="social-links">
+          <a href="https://instagram.com/om.satyarthi" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon social-ig">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+        </div>
+      </div>
+      <form id="contact-form" data-animate="fade-left" data-delay="0.2">
+        <div class="form-group">
+          <input type="text" id="name" name="name" required placeholder=" " autocomplete="name" />
+          <label for="name">Your Name</label>
+          <div class="form-line"></div>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" name="email" required placeholder=" " autocomplete="email" />
+          <label for="email">Your Email</label>
+          <div class="form-line"></div>
+        </div>
+        <div class="form-group">
+          <textarea id="message" name="message" rows="4" required placeholder=" "></textarea>
+          <label for="message">Your Message</label>
+          <div class="form-line"></div>
+        </div>
+        <button type="submit" class="submit-btn">
+          <span>Send Message</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="footer-inner">
+      <span>&copy; 2026 frame2frame · Om Satyarthi</span>
+      <span class="footer-tagline">Every frame tells a story</span>
+    </div>
+  </footer>
+
+  <!-- ============ SCRIPTS ============ -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox@3.2.0/dist/js/glightbox.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
